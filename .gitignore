@@ -1,0 +1,107 @@
+# Projeto APSP-CUDA - .gitignore
+
+# Executáveis
+graph_gen
+apsp_seq
+apsp_cuda
+*.exe
+*.out
+
+# Arquivos objeto e bibliotecas
+*.o
+*.a
+*.so
+*.dylib
+
+# Arquivos temporários de compilação
+*.d
+*.tmp
+
+# Arquivos de dados gerados
+data/graphs/*.txt
+data/results/*.txt
+data/results/*.csv
+data/results/*.log
+!data/graphs/.gitkeep
+!data/results/.gitkeep
+
+# Gráficos gerados
+data/results/plots/*.png
+data/results/plots/*.pdf
+!data/results/plots/.gitkeep
+
+# Arquivos de teste temporários
+test_*.txt
+quick_*.txt
+bench_*.txt
+
+# Arquivo de entrega
+*.tgz
+*.tar.gz
+*.zip
+
+# Logs e outputs
+*.log
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+
+# Jupyter Notebooks (se usar)
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.bak
+
+# Profiling e debug
+*.nvvp
+*.qdrep
+*.sqlite
+cuda-*.log
+nvprof-*.txt
+
+# CUDA cache
+*.cubin
+*.ptx
+*.fatbin
+
+# Documentos temporários LaTeX (se usar)
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+
+# Backup do relatório
+docs/*_backup.pdf
+docs/temp_*
+
+# Arquivos do sistema
+Thumbs.db
+.directory
+
+# Arquivos de cache
+.cache/
+
+# Mantém estrutura de diretórios vazios
+!.gitkeep
